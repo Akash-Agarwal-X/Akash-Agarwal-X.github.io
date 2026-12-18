@@ -129,7 +129,7 @@ export const profile = {
         "Led a 5–6 member compliance team supporting 8–10 enterprise clients in aviation and healthcare.",
         "Brought 1,000+ Linux and enterprise machines into security compliance within a 2-week deadline with Bash and CMD scripts for silent, unattended rollout.",
         "Closed 1,000+ compliance tickets (~100 a day) with a one-ticket-per-machine workflow, and built patch-compliance reports and dashboards for clients.",
-        "Resolved L2/L3 production incidents for client systems; received the TCS Appreciation Award for the rollout.",
+        "Resolved L2/L3 production incidents for client systems; received the TCS Excellence Award for the rollout.",
       ],
     },
   ],
@@ -193,7 +193,7 @@ export const profile = {
           "For turning a prototype AI tool into a research data management framework used at ASU.",
       },
       {
-        title: "Appreciation Award",
+        title: "Excellence Award",
         issuer: "Tata Consultancy Services",
         year: "2022",
         description:
