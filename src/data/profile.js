@@ -240,6 +240,8 @@ export const profile = {
       "GraphQL",
       "WebSockets",
       "Apache Kafka",
+      "Apache Flink",
+      "Apache Airflow",
       "Event-driven architecture",
       "Node.js",
       "Express",
@@ -268,7 +270,7 @@ export const profile = {
       "Terraform",
       "GitHub Actions",
     ],
-    data: ["PostgreSQL", "DynamoDB", "Redis", "BullMQ", "Neo4j", "Qdrant", "FAISS", "pgvector", "Observability"],
+    data: ["ClickHouse", "Apache Iceberg", "PostgreSQL", "DynamoDB", "Redis", "BullMQ", "Neo4j", "Qdrant", "FAISS", "pgvector", "Observability"],
     quality: ["Jest", "PyTest", "Cypress", "Selenium", "XCUITest", "Gatling", "React", "Next.js"],
     aiAssist: [
       "LLM agents",
@@ -284,6 +286,15 @@ export const profile = {
   },
 
   projects: [
+    {
+      name: "Real-Time Analytics Pipeline",
+      badge: "Personal project · rebuilt Dec 2026",
+      period: "Mar 2026 · rebuilt Dec 2026",
+      tech: ["Kafka", "Apache Flink", "ClickHouse", "Apache Iceberg", "Airflow", "Docker"],
+      description:
+        "Streaming analytics for service traffic, latency and errors: Kafka feeds Flink SQL 1-minute windows with a 30-second watermark, ClickHouse serves queries from compressed columnar tables, Iceberg keeps raw history, and an hourly Airflow backfill recomputes metrics so late events are counted. Includes a ClickHouse vs PostgreSQL benchmark.",
+      links: [{ label: "GitHub repo", href: "https://github.com/Akash-Agarwal-X/realtime-analytics-pipeline" }],
+    },
     {
       name: "Reductoken",
       badge: "2nd place · VillageHacks '26 (AutoDB track)",
