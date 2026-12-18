@@ -13,7 +13,7 @@ export function Hero() {
       <div className="hero__inner">
         <p className="hero__eyebrow">
           <span className="hero__eyebrow-dot" aria-hidden />
-          Sharedmemory.ai · Backend · Reliable systems
+          Backend · Distributed systems · AI agents
         </p>
         <h1 className="hero__title" id="hero-title">
           {profile.name}

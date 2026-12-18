@@ -9,8 +9,8 @@ export function Projects() {
           Featured projects
         </h2>
         <p className="section__lede">
-          Shipments you can click through — RAG infrastructure, agent-memory tooling, and a
-          team-built orchestrator with a public codebase.
+          Two hackathon wins, a multi-agent orchestrator and an AI tutoring capstone, with code
+          you can read on GitHub.
         </p>
         <div className="project-grid">
           {profile.projects.map((p) => (

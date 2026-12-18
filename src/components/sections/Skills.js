@@ -24,8 +24,8 @@ export function Skills() {
           Technical skills
         </h2>
         <p className="section__lede">
-          Primarily JVM and Python backends, plus the AWS/GCP toolchain for shipping and
-          observing production systems end to end.
+          Backend and distributed systems in Java, Python, TypeScript and Go, AI agents and
+          retrieval, and the AWS, GCP and Azure tooling to ship and run them in production.
         </p>
         <div className="skill-grid">
           <SkillCard title="Languages" items={languages} />
@@ -33,7 +33,7 @@ export function Skills() {
           <SkillCard title="Cloud & infrastructure" items={cloud} />
           <SkillCard title="Data & observability" items={data} />
           <SkillCard title="Quality & full-stack" items={quality} />
-          <SkillCard title="Modern development workflow" items={aiAssist} />
+          <SkillCard title="AI & LLMs" items={aiAssist} />
         </div>
       </div>
     </section>

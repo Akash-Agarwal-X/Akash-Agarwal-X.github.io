@@ -8,8 +8,8 @@ export function Education() {
           Education
         </h2>
         <p className="section__lede">
-          Master&apos;s-level software engineering at ASU alongside separate Pune M.S. and B.S.
-          degrees in Computer Science so each credential stays visible.
+          A U.S. master&apos;s in software engineering, after a master&apos;s and bachelor&apos;s in
+          computer science in India.
         </p>
         <div className="edu-list">
           {profile.education.map((edu) => (

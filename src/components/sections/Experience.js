@@ -8,8 +8,8 @@ export function Experience() {
           Experience
         </h2>
         <p className="section__lede">
-          Products and platforms from founding-stage startup work through hyperscale AWS
-          internals — focused on correctness, throughput, and operability under failure.
+          From a production service at AWS to a startup I co-founded, focused on systems that stay
+          fast and reliable under real load.
         </p>
         <div className="timeline">
           {profile.experience.map((job) => (

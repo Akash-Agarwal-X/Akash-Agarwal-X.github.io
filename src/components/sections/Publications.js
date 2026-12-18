@@ -14,8 +14,7 @@ export function Publications() {
           Publications
         </h2>
         <p className="section__lede">
-          Research snapshots that pair systems thinking with applied AI narratives — mirrored from
-          your prior portfolio links.
+          Two papers on applied AI, published in IRJET in 2023.
         </p>
         <div className="media-grid">
           {profile.publications.map((pub) => (

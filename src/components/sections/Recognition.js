@@ -11,9 +11,8 @@ export function Recognition() {
           Honors, scores & open source
         </h2>
         <p className="section__lede">
-          Competitions and employer recognition sit next to standout academic outcomes. Peer-reviewed
-          papers stay in Publications above; live hackathon demos are linked below and in Featured
-          projects.
+          Hackathon placements, awards from ASU and TCS, and the open-source libraries I published
+          for SharedMemory.
         </p>
 
         <h3 className="subsection-title">Academic performance</h3>
